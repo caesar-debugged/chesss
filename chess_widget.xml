@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp"
+    android:background="#101820">
+    <TextView android:id="@+id/widget_title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="CHESS TRACKER · 7 DAYS"
+        android:textColor="#F5C76A" android:textStyle="bold" android:textSize="14sp"/>
+    <TextView android:id="@+id/widget_today" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="TODAY  0 games · W 0 L 0 D 0 · —"
+        android:textColor="#FFFFFF" android:textSize="13sp" android:paddingTop="7dp"/>
+    <TextView android:id="@+id/widget_games" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Games 0   W 0  L 0  D 0"
+        android:textColor="#FFFFFF" android:textSize="16sp" android:paddingTop="8dp"/>
+    <TextView android:id="@+id/widget_accuracy" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Accuracy —"
+        android:textColor="#80D9A0" android:textSize="16sp" android:paddingTop="4dp"/>
+    <TextView android:id="@+id/widget_moves" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Brilliant 0 · Great 0 · Mistake 0 · Blunder 0"
+        android:textColor="#D5DCE2" android:textSize="12sp" android:paddingTop="6dp"/>
+    <TextView android:id="@+id/widget_sync" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Open app to sync"
+        android:textColor="#AEBBC6" android:textSize="11sp" android:paddingTop="6dp"/>
+</LinearLayout>
